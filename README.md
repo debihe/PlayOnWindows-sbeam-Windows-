@@ -2,7 +2,7 @@
 
 > **Windows 本地游戏架、8 款免费原创小游戏，以及一张 0 元的网页商店。**
 
-![PlayOnWindows / sbeam 主界面](docs/screenshot.png)
+
 
 ## 软件标题
 
@@ -44,18 +44,7 @@
 
 > 本 README 同时是完整项目工作区的总说明。源码压缩包包含主程序、游戏的 8 个独立目录、文档、素材和生成器；`website/`、`promo/`、`dist/` 等成品目录保存在完整工作区，上传 GitHub 时请把它们和 `dist/` 里的压缩包放进代码仓库或 **Releases**。
 
-## 画面预览
 
-<table>
-<tr>
-<td width="55%"><img src="docs/store-preview.webp" alt="Steam 商店式免费商店首页"></td>
-<td width="45%"><img src="docs/games-lineup.webp" alt="8 款 Sbeam Arcade 游戏真实游戏内画面"></td>
-</tr>
-<tr>
-<td><b>免费商店：</b>深色商店首页、8 款 0 元游戏，原创封面与真实游戏截图。</td>
-<td><b>Sbeam Arcade：</b>全部为可玩的小游戏，不是空壳占位。</td>
-</tr>
-</table>
 
 ## 主程序：PlayOnWindows / sbeam
 
