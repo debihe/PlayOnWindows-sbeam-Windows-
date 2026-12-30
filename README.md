@@ -4,20 +4,9 @@
 
 
 
-## 软件标题
-
-**PlayOnWindows · sbeam**
-
-其他可用写法：
-
-- **中文完整标题**：`PlayOnWindows sbeam — Windows 本地游戏架、免费小游戏与商店`
-- **GitHub 仓库名建议**：`playonwindows-sbeam`
-- **英文标题**：`PlayOnWindows sbeam — a local Windows game shelf, eight free games, and a storefront`
-- **GitHub Topics 建议**：`qt6` `cpp17` `windows` `game-launcher` `portable` `gplv3` `0bsd` `mini-games` `steam-style-store`
-
 ## 软件描述
 
-**中文（可直接填到 GitHub 的 About / 软件简介）：**
+**中文：**
 
 > PlayOnWindows（小名 sbeam）是一款用 Qt 6 / C++17 编写的 Windows 本地游戏架：集中管理 .exe 与 .lnk、显示真实图标、跟踪运行状态，支持八国语言。项目还包含 8 款永久 0 元的原创小游戏、Steam 风格免费商店和历史栏目。软件与官网源代码采用 GPLv3，游戏采用 0BSD。
 
